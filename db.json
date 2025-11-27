@@ -1,0 +1,54 @@
+{
+  "workers": [
+    { "id": 1, "name": "Arun", "place": "Chennai", "work": "Electrician" },
+    { "id": 2, "name": "Kumar", "place": "Coimbatore", "work": "Plumber" },
+    { "id": 3, "name": "Rahul", "place": "Madurai", "work": "Carpenter" },
+    { "id": 4, "name": "Sathish", "place": "Erode", "work": "Painter" },
+    { "id": 5, "name": "Lakshmi", "place": "Salem", "work": "House Maid" },
+    { "id": 6, "name": "Vijay", "place": "Trichy", "work": "AC Technician" },
+    { "id": 7, "name": "Deepa", "place": "Chennai", "work": "Cook" },
+    { "id": 8, "name": "Naveen", "place": "Tirunelveli", "work": "Driver" },
+    { "id": 9, "name": "Meena", "place": "Vellore", "work": "Gardener" },
+    { "id": 10, "name": "Prakash", "place": "Thoothukudi", "work": "Welder" },
+    { "id": 11, "name": "Shiva", "place": "Namakkal", "work": "Electrician" },
+    { "id": 12, "name": "Ravi", "place": "Kovilpatti", "work": "Mechanic" },
+    { "id": 13, "name": "Saravanan", "place": "Tanjore", "work": "Tailor" },
+    { "id": 14, "name": "Harini", "place": "Chennai", "work": "Beautician" },
+    { "id": 15, "name": "Vikram", "place": "Madurai", "work": "Plumber" },
+    { "id": 16, "name": "Suriya", "place": "Coimbatore", "work": "Painter" },
+    { "id": 17, "name": "Jeeva", "place": "Salem", "work": "Electrician" },
+    { "id": 18, "name": "Mohan", "place": "Erode", "work": "Furniture Repair" },
+    { "id": 19, "name": "Priya", "place": "Chennai", "work": "Home Nurse" },
+    { "id": 20, "name": "Akash", "place": "Trichy", "work": "AC Mechanic" }
+  ],
+
+  "contractors": [
+    { "id": 1, "name": "SR Constructions", "place": "Chennai", "work": "Building Contractor" },
+    { "id": 2, "name": "Green Homes", "place": "Salem", "work": "Interior Works" },
+    { "id": 3, "name": "Bright Builders", "place": "Madurai", "work": "Civil Works" },
+    { "id": 4, "name": "Smart Fix", "place": "Trichy", "work": "Renovation" },
+    { "id": 5, "name": "Skyline Works", "place": "Coimbatore", "work": "Roofing" },
+    { "id": 6, "name": "Royal Interiors", "place": "Chennai", "work": "Modular Kitchen" },
+    { "id": 7, "name": "Perfect Planners", "place": "Erode", "work": "Project Planning" },
+    { "id": 8, "name": "City Repair Hub", "place": "Chennai", "work": "Maintenance" },
+    { "id": 9, "name": "Sunrise Developers", "place": "Tiruppur", "work": "Real Estate" },
+    { "id": 10, "name": "Modern Works", "place": "Karur", "work": "Steel Fabrication" },
+    { "id": 11, "name": "Master Crafts", "place": "Madurai", "work": "Carpentry" },
+    { "id": 12, "name": "Best Interiors", "place": "Coimbatore", "work": "Interior Design" },
+    { "id": 13, "name": "Golden Homes", "place": "Chennai", "work": "Construction" },
+    { "id": 14, "name": "Urban Build", "place": "Salem", "work": "Civil Contractor" },
+    { "id": 15, "name": "Dream Designers", "place": "Erode", "work": "Interior Works" },
+    { "id": 16, "name": "Royal Constructions", "place": "Trichy", "work": "Building Contractor" },
+    { "id": 17, "name": "Blue Sky Builders", "place": "Vellore", "work": "Civil Works" },
+    { "id": 18, "name": "HighTech Renovators", "place": "Chennai", "work": "Renovation" },
+    { "id": 19, "name": "Home Makers", "place": "Tirunelveli", "work": "Interior Works" },
+    { "id": 20, "name": "Mega Builders", "place": "Coimbatore", "work": "Construction" }
+  ],
+
+  "categories": [
+    "Electrical", "Plumbing", "Painting", "Travel", "Cleaning",
+    "AC Service", "Masonry", "Carpentry", "Gardening", "Interior Works",
+    "Roofing", "Civil Works", "House Maid", "Driver", "Cook",
+    "Beautician", "Mechanic", "Welder", "Tailor", "Maintenance"
+  ]
+}
